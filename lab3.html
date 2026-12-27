@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Operations</title>
+</head>
+<body>
+
+<script>
+
+// Read string from user
+let str = prompt("Enter a string");
+
+// 1. Find length
+console.log("Length:", str.length);
+
+// 2. Extract JavaScript
+let start = str.indexOf("JavaScript");
+
+if (start != -1) {
+    let word = str.substring(start, start + 10);
+    console.log("Extracted word:", word);
+} else {
+    console.log("JavaScript word not found");
+}
+
+// 3. Replace one word with another
+let newStr = str.replace("JavaScript", "Python");
+console.log("New String:", newStr);
+
+// 4. Palindrome function
+function isPalindrome() {
+    let st="madam"
+    let rev = st.split("").reverse().join("");
+
+    return st === rev;
+}
+
+console.log("Is Palindrome:", isPalindrome());
+
+</script>
+
+</body>
+</html>

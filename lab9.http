@@ -1,0 +1,30 @@
+### GET all products
+GET http://localhost:3000/products
+
+
+### POST new product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name": "Keyboard",
+    "price": 1000
+}
+
+
+### GET product by ID
+GET http://localhost:3000/products/1
+
+
+### UPDATE product
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+    "name": "Laptop",
+    "price": 60000
+}
+
+
+### DELETE product
+DELETE http://localhost:3000/products/1
